@@ -1,4 +1,4 @@
-// pocket-vectors: brute-force scoring kernels (NEON on arm64, scalar elsewhere). MIT licence.
+// pocket-vectors: brute-force scoring kernels (NEON on arm64, scalar elsewhere). CC0-1.0 OR 0BSD.
 #include "pv_kernels.h"
 
 #include <stdatomic.h>
