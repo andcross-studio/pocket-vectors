@@ -1,4 +1,4 @@
-// pocket-vectors: brute-force scoring kernels (NEON on arm64, scalar elsewhere). MIT licence.
+// pocket-vectors: brute-force scoring kernels (NEON on arm64, scalar elsewhere). CC0-1.0 OR 0BSD.
 // Rows are contiguous, `dim` values each; scores[i] = dot(query, row i).
 #ifndef PV_KERNELS_H
 #define PV_KERNELS_H
