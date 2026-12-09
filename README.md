@@ -117,4 +117,5 @@ iOS 27 / macOS 27, Swift 6. Dimension a multiple of 16; `k` up to 1,024.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Public domain: [CC0 1.0](LICENSE), or [0BSD](LICENSE-0BSD) if you need an OSI licence (`CC0-1.0 OR 0BSD`).
+Use it for anything, with no attribution required.

@@ -2,7 +2,7 @@
 // pocket-vectors: exact on-device vector search for Apple platforms. A flat int8 / fp16 /
 // fp32 index with NEON kernels, memory-mapped files and row filters (PocketVectors), plus an optional
 // Core ML text encoder pinned to the Neural Engine and a compute-plan check (PocketVectorsCoreML).
-// No dependencies beyond the OS. MIT licence.
+// No dependencies beyond the OS. CC0-1.0 OR 0BSD (no attribution required).
 import PackageDescription
 
 let package = Package(
